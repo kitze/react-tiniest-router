@@ -35,7 +35,7 @@
     "pretty-quick": "^1.11.1",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "tsdx": "^0.7.1",
+    "tsdx": "^2.0.0",
     "tslib": "^1.10.0",
     "typescript": "^3.5.2"
   },
